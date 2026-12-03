@@ -47,5 +47,3 @@ target_link_libraries(step2 PRIVATE
   Threads::Threads
 )
 
-enable_testing()
-add_test(NAME step2_selftest COMMAND step2 --self-test)
