@@ -31,11 +31,15 @@ add_executable(step2
   src/protocol.cpp
   src/serial_link.cpp
   src/obstacle.cpp
+  src/area_state_machine.cpp
 )
 target_include_directories(step2 PRIVATE
   ${OpenCV_INCLUDE_DIRS}
   ${CMAKE_CURRENT_SOURCE_DIR}/include
   ${CMAKE_CURRENT_SOURCE_DIR}/third_party/CSerialPort/include
+)
+target_compile_definitions(step2 PRIVATE
+  STEP2_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}"
 )
 target_link_libraries(step2 PRIVATE
   ${OpenCV_LIBS}
